@@ -28,6 +28,9 @@ This project is a predictive system that uses **Support Vector Machine (SVM)** t
 - Training Accuracy: ~79%  
 - Testing Accuracy: ~77%  
 
-## Author
+## How to Run
+1. Open the notebook in **Google Colab**
+2. Run all cells to reproduce results
 
-Javeria
+[![View Notebook](https://img.shields.io/badge/Open%20in%20GitHub-181717?logo=github)](https://github.com/Javeriafazal/diabetes-predictive-system/blob/main/Project_2_Diabetes_Prediction.ipynb)
+
