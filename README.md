@@ -4,7 +4,7 @@ This project is a predictive system that uses **Support Vector Machine (SVM)** t
 
 ## Dataset
 
-- Features include: Glucose, BMI, Age, Blood Pressure, Insulin, Skin Thickness, Diabetes Pedigree Function, etc.
+- Features include: Glucose, BMI, Age, Blood Pressure, Insulin, Skin Thickness, Diabetes Pedigree Function.
 - Target: Outcome (0 = Not Diabetic, 1 = Diabetic)
 
 ## Approach
